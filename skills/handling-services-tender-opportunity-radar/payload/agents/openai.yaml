@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "搬运服务招投标采购机会雷达"
+display_name_en: "Goods Handling Services Tender Opportunity Radar"
+short_description: "查询厂矿、仓库配送中心、生产园区与货运场站的厂内库内物料搬运、货物搬运、短驳倒运、堆码拆垛、叉车带人搬运与搬运劳务外包服务采购机会，按作业场景与计价方式分层整理。"
+description: "查询搬运服务招投标采购机会，覆盖厂矿企业、仓库配送中心、生产园区与货运场站的厂内库内物料搬运、货物搬运、短驳倒运、堆码拆垛、入出库搬运、叉车与AGV带人搬运作业、大件设备移位搬运、搬运劳务外包与驻场搬运承揽；按作业场景、货物类型、服务模式与计价方式分层，依据原文整理服务范围、作业对象、资质许可、人员设备要求、计价方式、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $handling-services-tender-opportunity-radar 查询与整理搬运服务招投标采购机会；默认全国近30个自然日第1页，可按地区、作业场景、货物类型、服务模式和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天厂矿与仓库配送中心物料搬运、货物搬运服务外包招投标项目，先看第1页。"
+  - "查生产园区的厂内搬运、短驳倒运、堆码拆垛与叉车带人搬运作业采购，按作业场景与计价方式分层。"
+  - "分析近6个月搬运服务与驻场搬运劳务中标线索，说明服务范围、计价方式与金额口径。"
+examples_en:
+  - "Find nationwide plant and warehouse material moving and cargo handling service outsourcing tenders from the past 30 days, starting with page one."
+  - "Find in-plant moving, short-haul transfer, stacking and manned forklift moving services by operation scenario and pricing basis."
+  - "Analyze six months of goods handling and on-site moving labor awards by service scope, pricing basis and amount basis."
+interface:
+  display_name: "搬运服务招投标采购机会雷达"
+  short_description: "查询厂矿、仓库配送中心、生产园区与货运场站的厂内库内物料搬运、货物搬运、短驳倒运、堆码拆垛、叉车带人搬运与搬运劳务外包服务采购机会，按作业场景与计价方式分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $handling-services-tender-opportunity-radar 查询搬运服务招投标采购机会，并按作业场景与计价方式分层整理。"
